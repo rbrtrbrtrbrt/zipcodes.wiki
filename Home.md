@@ -1,1 +1,1 @@
-List of zip codes from ZipCodeo.com
+List of zip codes from [ZipCodeo.com](https://zipcodeo.com/)
